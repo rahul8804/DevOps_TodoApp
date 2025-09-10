@@ -11,9 +11,9 @@ services:
 
   frontend:
     build:
-      context: ./client
+      context: ./client 
       args:
-        VITE_API_URL: http://3.26.242.54:5000/api
+        VITE_API_URL: http://localhost:5000/api
     container_name: frontend
     restart: always
     ports:
